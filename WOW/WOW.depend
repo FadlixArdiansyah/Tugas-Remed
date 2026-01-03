@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1767447502 source:c:\users\m.fadli ardiansyah\onedrive\documents\rem\wow\sll.cpp
+	<iostream>
+	"sll.h"
+
+1767447502 c:\users\m.fadli ardiansyah\onedrive\documents\rem\wow\sll.h
+	<iostream>
+
